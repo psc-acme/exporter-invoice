@@ -1,0 +1,39 @@
+{
+    "name": "psc-acme/exporter-invoice",
+    "description": "Package exporter-invoice for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ExporterInvoice\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "symfony/http-kernel": "^6.2",
+        "doctrine/collections": "^2.0",
+        "symfony/yaml": "^7.0",
+        "symfony/event-dispatcher": "^7.0",
+        "carbon/carbon": "^3.0"
+    },
+    "require-dev": {
+        "infection/infection": "^0.27"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
